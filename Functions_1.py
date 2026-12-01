@@ -14,6 +14,7 @@ def add(a,b):
     print(ans)
         
 # with return type without para
+
 def mul():
     return 2*2
 print(mul(+2))
@@ -21,6 +22,7 @@ op=mul()
 print(op+10*2)
 
 ##with return type with para by taking user ip
+
 num=int(input("enter a number: "))
 def cube(num):
     return num*num*num
