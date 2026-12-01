@@ -1,5 +1,3 @@
-
-
 class BankAccount:
     # para con
     def__init__(self,name,bal):
@@ -17,8 +15,8 @@ class BankAccount:
         op= self.bal+amount
         print(amount,"credied & av bal is",op)
 
-        #check bal
-        def checkbal(self):
+    #check bal
+    def checkbal(self):
             print("av bal is ",self.bal)
 
 
